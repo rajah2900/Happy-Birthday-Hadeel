@@ -1,0 +1,260 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday Hadeel 🎂</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      text-align: center;
+      background: #ffe6f2;
+      font-family: "Comic Sans MS", cursive, sans-serif;
+      overflow-x: hidden;
+    }
+
+    h1 {
+      font-size: 3em;
+      color: #ff66b2;
+      margin-top: 30px;
+      animation: fadeIn 3s ease-in-out, bounce 2s infinite alternate;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @keyframes bounce {
+      from { transform: translateY(0); }
+      to { transform: translateY(-20px); }
+    }
+
+    .gallery {
+      margin-top: 30px;
+      padding-bottom: 50px; /* مسافة للأسفل */
+    }
+
+    .gallery img {
+      width: 300px;
+      max-width: 90%; /* تجاوب أفضل على الهواتف */
+      margin: 15px;
+      border-radius: 20px;
+      box-shadow: 0px 4px 12px rgba(0,0,0,0.2);
+      opacity: 0;
+      animation: showImage 2s forwards;
+    }
+
+    .gallery img:nth-child(1) { animation-delay: 1s; }
+    .gallery img:nth-child(2) { animation-delay: 2s; }
+    .gallery img:nth-child(3) { animation-delay: 3s; }
+
+    @keyframes showImage {
+      to { opacity: 1; transform: scale(1.05); }
+    }
+
+    /* بالونات */
+    .balloon {
+      position: absolute;
+      bottom: -150px;
+      width: 80px;
+      height: 100px;
+      border-radius: 50%;
+      background: #ffb3d9;
+      animation: floatUp 10s infinite;
+    }
+
+    .balloon:after {
+      content: "";
+      position: absolute;
+      bottom: -30px;
+      left: 50%;
+      width: 2px;
+      height: 30px;
+      background: #999;
+    }
+
+    @keyframes floatUp {
+      0% { bottom: -150px; }
+      100% { bottom: 100%; }
+    }
+
+    /* كونفيتي */
+    .confetti {
+      position: fixed;
+      width: 8px;
+      height: 14px;
+      background-color: pink;
+      top: -10px;
+      animation: fall 5s infinite;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(100vh) rotate(360deg); }
+    }
+    
+    /* تنسيق الرسالة السرية وظهورها */
+    @keyframes fadeInMessage {
+      from { opacity: 0; transform: translate(-50%, -50%) scale(0.8); }
+      to { opacity: 1; transform: translate(-50%, -50%) scale(1); }
+    }
+    
+    #secretMessage p {
+      margin-bottom: 15px;
+      padding: 0 5px;
+    }
+  </style>
+</head>
+<body>
+  
+  <button id="secretButton" style="
+      background: none;
+      border: none;
+      color: transparent; /* إخفاء النص */
+      cursor: pointer;
+      font-size: 0.1em; /* تصغير حجم الخط */
+      position: absolute;
+      top: 10px;
+      left: 10px;
+      padding: 20px;
+      z-index: 10;
+  ">!Click Me!</button>
+
+  <h1>🎂 Happy Birthday Hadeel 🎉</h1>
+
+  <div id="secretMessage" style="
+      display: none;
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      background: #ff66b2; 
+      color: white;
+      padding: 30px;
+      border-radius: 15px;
+      box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+      font-size: 1.2em;
+      z-index: 100;
+      max-width: 90%; 
+      max-height: 90vh; 
+      overflow-y: auto; 
+      text-align: right; 
+      line-height: 1.7; 
+      animation: fadeInMessage 1s forwards;
+  ">
+      <p>
+          هديل يا أقرب الناس لقلبي كل سنة وإنتِ بخير يا أحلى هدية من ربنا بحياتي. اليوم مو بس عيد ميلادك اليوم عيد للّطف والضحك والذكريات الحلوة اللي صنعناها سوا. ما في كلمات بتكفي توصف قدّيش أنا ممتنة لوجودك بحياتي، وقدّيش وجودك بيخفّف عني كل تعب وبيخليني أبتسم حتى بأصعب الأيام.
+      </p>
+      <p>
+          من أوّل يوم صرنا فيه سوا كنتِ دايمًا الشخص اللي بيفهمني من نظرة اللي بيضحكني بدون ما أحكي واللي بيضلّ جنبي بكل الحالات وقت الفرح ووقت التعب. يمكن ما بحكيها كثير بس إنتِ فعلًا الأمان والراحة بالنسبة إلي، أخت قبل ما تكوني بنت خالي وشريكتي بالسكن.
+      </p>
+      <p>
+          بتمنى لكِ سنة مليانة طمأنينة وفرح وراحة بال، سنة تتحقق فيها كل أحلامك خطوة بخطوة وتظلي دايمًا هالإنسانة اللطيفة اللي بتملأ المكان طاقة حلوة. الله يحميكِ من كل سوء ويخلي ضحكتك ما تغيب ويعطيكِ من الخير أضعاف اللي بتتمنيه.
+      </p>
+      <p style="font-weight: bold; font-size: 1.4em; color: #fff;">
+          بحبك يا هديل عن جد بحبك بطريقة ما بتتوصف💛
+      </p>
+      <p>
+          عيد ميلاد سعيد يا أجمل إنسانة وإن شاء الله تضلّ حياتك مليانة حبّ وسعادة ونجاح مثل ما بتستاهلي 🎂🌸 بموت أشوفك مبسوطة اليوم لأنّ فرحتك بالنسبة إلي فرحة كبيرة ما بتنوصف.
+      </p>
+
+      <hr style="border-color: rgba(255, 255, 255, 0.5); margin: 20px 0;">
+
+      <button onclick="document.getElementById('secretMessage').style.display = 'none';" 
+              style="margin-top: 10px; padding: 10px 30px; border: none; border-radius: 20px; background: white; color: #ff66b2; font-weight: bold; cursor: pointer;">
+          إغلاق وقراءة الرسالة مجدداً
+      </button>
+  </div>
+
+
+  <div class="gallery">
+    <img src="photo1.jpg" alt="Memory 1">
+    <img src="photo2.jpg" alt="Memory 2">
+    <img src="photo3.jpg" alt="Memory 3">
+    <img src="photo4.jpg" alt="Memory 4">
+ 
+    <img src="photo5.jpg" alt="Memory 5">
+ 
+    <img src="photo6.jpg" alt="Memory 6">
+ 
+    <img src="photo7.jpg" alt="Memory 7">
+    <img src="photo8.jpg" alt="Memory 8">
+ 
+    <img src="photo9.jpg" alt="Memory 9">
+ 
+    <img src="photo10.jpg" alt="Memory 10">
+    <img src="photo11.jpg" alt="Memory 11">
+    <img src="photo12.jpg" alt="Memory 12">
+    <img src="photo13.jpg" alt="Memory 13">
+    <img src="photo14.jpg" alt="Memory 14">
+ 
+    <img src="photo15.jpg" alt="Memory 15">
+ 
+    <img src="photo16.jpg" alt="Memory 16">
+ 
+    <img src="photo17.jpg" alt="Memory 17">
+    <img src="photo18.jpg" alt="Memory 18">
+ 
+    <img src="photo19.jpg" alt="Memory 19">
+ 
+    <img src="photo20.jpg" alt="Memory 20">
+    <img src="photo21.jpg" alt="Memory 21">
+    <img src="photo22.jpg" alt="Memory 22">
+    <img src="photo23.jpg" alt="Memory 23">
+    <img src="photo24.jpg" alt="Memory 24">
+ 
+    <img src="photo25.jpg" alt="Memory 25">
+ 
+    <img src="photo26.jpg" alt="Memory 26">
+ 
+    <img src="photo27.jpg" alt="Memory 27">
+    <img src="photo28.jpg" alt="Memory 28">
+ 
+    <img src="photo29.jpg" alt="Memory 29">
+ 
+    <img src="photo30.jpg" alt="Memory 30">
+    <img src="photo31.jpg" alt="Memory 31">
+    <img src="photo32.jpg" alt="Memory 32">
+    <img src="photo33.jpg" alt="Memory 33">
+    <img src="photo34.jpg" alt="Memory 34">
+ 
+    <img src="photo35.jpg" alt="Memory 35">
+ 
+    <img src="photo36.jpg" alt="Memory 36">
+ 
+    <img src="photo37.jpg" alt="Memory 37">
+    <img src="photo38.jpg" alt="Memory 38">
+ 
+    <img src="photo39.jpg" alt="Memory 39">
+ 
+    <img src="photo40.jpg" alt="Memory 40">
+    <img src="photo41.jpg" alt="Memory 41">
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-sweet.mp3" type="audio/mpeg">
+  </audio>
+
+  <div class="balloon" style="left: 20%; background:#ff99cc;"></div>
+  <div class="balloon" style="left: 50%; background:#ff66b2;"></div>
+  <div class="balloon" style="left: 80%; background:#ff80bf;"></div>
+
+  <script>
+    // 1. كود الكونفيتي
+    for (let i = 0; i < 50; i++) {
+      let confetti = document.createElement("div");
+      confetti.className = "confetti";
+      confetti.style.left = Math.random() * 100 + "vw";
+      confetti.style.backgroundColor = ["#ff99cc","#ffb3e6","#ffe6f2","#ff80bf"][Math.floor(Math.random()*4)];
+      confetti.style.animationDuration = (Math.random() * 3 + 2) + "s";
+      document.body.appendChild(confetti);
+    }
+    
+    // 2. كود تفعيل الزر السري
+    document.getElementById("secretButton").addEventListener("click", function() {
+        document.getElementById("secretMessage").style.display = "block";
+    });
+  </script>
+</body>
+</html>
